@@ -7,3 +7,7 @@
 One line naming the day the world ends — Monday, February 14, 2028 — with a short funny reason: Earth gets dumped by the Sun on Valentine's Day and, heartbroken, simply stops spinning.
 
 Chosen from a 10-candidate tournament judged on humour, day-reason fit, invention, and tightness (115 characters).
+
+## Proses turnamen
+
+Sepuluh kandidat ditulis dulu, lalu pemenang dipilih lewat eliminasi pairwise: tiap pasangan kandidat diadu head-to-head dengan kriteria lucu > kecocokan hari-alasan > inventif > rapat, dan yang kalah gugur sampai tersisa satu entri terbaik.

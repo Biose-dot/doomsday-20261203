@@ -7,6 +7,8 @@ day plus a short funny reason) to entry.txt.
 import os
 
 ENTRY_TEXT = (
+    # Dipilih karena Valentine + putus cinta = kecocokan hari-alasan paling
+    # rapat; twist Bumi patah hati lalu berhenti berputar.
     "Monday, February 14, 2028: Earth gets dumped by the Sun on "
     "Valentine's Day and, heartbroken, simply stops spinning."
 )
